@@ -1,0 +1,6 @@
+const vC=()=>`<div class="pg"><h2>B-Tree vs binary search tree</h2><p class="sub">The same keys, inserted in the same order, into both. Keys are shared with the insertion page.</p>
+<div class="card"><div class="row" style="margin-top:0"><button class="b" onclick="load(SAMPLE)">Sample 15</button><button class="b" onclick="load(Array.from({length:20},(_,i)=>i+1))">Sorted 1–20</button><button class="b" onclick="load(Array.from({length:20},()=>0).map(()=>0).map((_,i)=>i).sort(()=>Math.random()-.5).map(x=>x*3+1))">Random 20</button><button class="b" onclick="load([])">Reset</button></div>
+<label class="sl" style="max-width:320px">Max keys per node: <b id="mv">3</b><input type="range" min="2" max="5" value="${S.m}" oninput="setM(this.value)"></label>${tg()}</div>
+<div class="cg"><div class="card"><h3>B-Tree</h3><div class="sv" style="overflow-x:auto"><svg id="bt"></svg></div></div><div class="card"><h3>Binary search tree</h3><div class="sv" style="overflow-x:auto"><svg id="bs"></svg></div></div></div>
+<div class="card" style="margin-top:18px"><div id="tb"></div><div class="row"><input id="fk" type="number" placeholder="Key to find"><button class="b p" onclick="cSearch()">Search both</button><span id="rd" class="dim"></span></div></div></div>`;
+
